@@ -1,16 +1,76 @@
-## Hi there 👋
+# Hi, I'm Vratislav Režo 👋
 
-<!--
-**VratislavR/VratislavR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ing., PhD. · Researcher & engineer in power electronics, semiconductors and sensors** · Bratislava, Slovakia 🇸🇰
 
-Here are some ideas to get you started:
+I work at the **Institute of Electronics and Photonics, FEI STU Bratislava**, within **SK CHIPS** (Slovak Centre for Semiconductors). I lead a design team for **power modules** (data centers, electric vehicles) and work in the measurement team, focusing on the thermal and electrical characterization of **Si IGBT and SiC** power semiconductors.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My academic background is in **organic and printed electronics, gas sensors and biosensors** (PhD 2025: *Development of wearable organic electronics for biosensor applications*). I take part in national and international research projects (APVV, VEGA, DIGI, SK–FR bilateral), lead several of them, and teach semiconductor technology, digital signal processing and embedded systems.
+
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4538--649X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-4538-649X)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-vratislav--rezo-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vratislav-rezo/)
+
+## ⚡ Focus areas
+
+| Area | What I work on |
+|---|---|
+| **Power electronics** | Power module design: current paths on DBC, parasitic extraction and chip arrangement (Ansys Q3D), thermomechanical and electrothermal simulation (Ansys APDL, COMSOL) |
+| **Power semiconductor characterization** | Thermal resistance via transient dual interface method (JESD51-14, Siemens T3Ster), static characterization (Keysight B1505A/B1506A), dynamic (double-pulse) testing |
+| **Organic & printed electronics** | OFET, OECT and OCMFET devices, inkjet-printed gas sensors, automated test setups and custom measurement instruments |
+| **Wearables & telemedicine** | Wearable ECG, body-temperature and UV-dose sensors, smart medication dispenser, organic-transistor biosensors |
+| **Embedded & IoT** | STM32, Arduino, ESP32, Raspberry Pi / Orange Pi, Siemens PLC, MQTT / Sigfox |
+
+## 🏆 Highlights
+
+- 🥇 Member of the STU team awarded **Scientist of the Year 2025 – Significant Scientific Contribution** (2026)
+- 🎓 **Student of the Year 2018** at STU (outstanding results in research and development); Dean's Awards for best work in *Electronics and Photonics* (2020, 2021); IEEE Czechoslovakia Section Award (2021)
+- 📄 Author of journal papers and conference contributions (ASDAM, ADEPT, ICETA and others) and of several **utility models** and patent applications in sensors and wearable devices
+- 🏁 Former member of **Stuba Green Team** (Formula Student electric car): telemetry, sensor systems and the *Smart charging system* in my bachelor thesis
+- 🚀 Graduate of the **ESET Challenger Science** programme (2025) and research stays at **ITRI (Taiwan)**, **ENSICAEN (France)** and **HUN-REN (Hungary)**
+
+## 📚 Selected publications
+
+- Režo, V., Kozárik, J., Marek, J.: *Safe thermal resistance characterization of a SiC power module using Simcenter MicReD T3STER.* ASDAM 2026, IEEE.
+- Režo, V., Weis, M.: *Design of a Low-Cost and High-Precision Measurement System Suitable for Organic Transistors.* Electronics 13(22), 2024. [doi:10.3390/electronics13224475](https://doi.org/10.3390/electronics13224475)
+- Khan, J., Rezo, V. et al.: *Flexible and highly selective NO₂ gas sensor based on direct-ink-writing of eco-friendly graphene oxide.* Chemosphere 367, 2024. [doi:10.1016/j.chemosphere.2024.143618](https://doi.org/10.1016/j.chemosphere.2024.143618)
+- Hanic, M., Vincze, T., Rezo, V., Weis, M.: *Nature of Ohmic and Schottky contacts on pentacene-based organic field-effect transistor.* Synthetic Metals 305, 2024. [doi:10.1016/j.synthmet.2024.117590](https://doi.org/10.1016/j.synthmet.2024.117590)
+- Vavrinsky, E. et al., incl. Rezo, V.: *The Current State of Optical Sensors in Medical Wearables.* Biosensors 12(4), 2022. [doi:10.3390/bios12040217](https://doi.org/10.3390/bios12040217)
+
+## 🛠️ Tech stack
+
+![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?logo=mathworks&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?logo=raspberrypi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+
+Also: Altium Designer, LTspice, Ansys (Q3D, APDL), COMSOL, LabVIEW, Simulink, Fusion 360, Node-RED.
+
+## 📂 Selected open projects
+
+| Year | Project | What it is |
+|---|---|---|
+| 2020 | [PCB Badges](https://github.com/VRDragon/badge) | Decorative badges manufactured as PCBs, including a glowing LED pumpkin |
+| 2019 | [RezevSys](https://github.com/VRDragon/RezevSys) | Touchscreen self-service reception and queue system (PHP, MySQL) |
+| 2018 | [STUBA EV Charger (STM32F105)](https://github.com/VRDragon/STUBA-EV-Charger) | Charger control firmware with OLED display and operating modes |
+| 2018 | [SGT Telemetry](https://github.com/VRDragon/STUBA_GREEN_TEAM_TELEMETRI_2018) | CAN-to-RF telemetry unit for a Formula Student electric car |
+| 2018 | [S7-1200 Conveyor Control](https://github.com/VRDragon/Conveyor-Automation-System-TIA-Portal-V13) | PLC conveyor control in TIA Portal V13 |
+| 2017 | [Arduino Web Relay 64](https://github.com/VRDragon/Arduino-64-Channel-Ethernet-Relay-Controller) | Arduino web server controlling 64 outputs over Ethernet |
+| 2017 | [OrangePi GPIO Controller](https://github.com/VRDragon/OPI-CONTROL-SYSTEM) | Flask web control of Orange Pi GPIO pins |
+| 2017 | [html (GPIO panel)](https://github.com/VRDragon/html) | PHP/JS web panel for 24 Orange Pi GPIO pins |
+| 2017 | [IR Remote Calculator](https://github.com/VRDragon/Arduino-IR-Remote-Calculator) | Calculator driven by an IR remote and a 7-segment display |
+| 2017 | [PeopleSpotter](https://github.com/VRDragon/detekcia-ludi) · [MotionWatch](https://github.com/VRDragon/detekcia-zmeny) · [ColorTracker](https://github.com/VRDragon/sledovanie-farby) | Classical computer-vision experiments with OpenCV |
+
+More: [APRSapp](https://github.com/VRDragon/APRSapp), an Android app for APRS and off-grid radio communication. I am also a licensed radio amateur.
+
+## 📫 Get in touch
+
+Open to collaboration on power module design, power semiconductor characterization, sensors and embedded projects. Reach me through [LinkedIn](https://www.linkedin.com/in/vratislav-rezo/) or open an issue or pull request in any repository.
+
+<sub>Most of the older repositories are archives of student and early-career projects, kept for historical and educational purposes.</sub>
