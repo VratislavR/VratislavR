@@ -67,7 +67,7 @@ Also: Altium Designer, LTspice, Ansys (Q3D, APDL), COMSOL, LabVIEW, Simulink, Fu
 | 2017 | [IR Remote Calculator](https://github.com/VRDragon/Arduino-IR-Remote-Calculator) | Calculator driven by an IR remote and a 7-segment display |
 | 2017 | [PeopleSpotter](https://github.com/VRDragon/detekcia-ludi) · [MotionWatch](https://github.com/VRDragon/detekcia-zmeny) · [ColorTracker](https://github.com/VRDragon/sledovanie-farby) | Classical computer-vision experiments with OpenCV |
 
-More: [APRSapp](https://github.com/VRDragon/APRSapp), an Android app for APRS and off-grid radio communication. I am also a licensed radio amateur.
+More: [APRSapp](https://github.com/VRDragon/APRSapp), an Android app for APRS and off-grid radio communication. 
 
 ## 📫 Get in touch
 
