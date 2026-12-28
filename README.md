@@ -7,6 +7,7 @@ I work at the **Institute of Electronics and Photonics, FEI STU Bratislava**, wi
 My academic background is in **organic and printed electronics, gas sensors and biosensors** (PhD 2025: *Development of wearable organic electronics for biosensor applications*). I take part in national and international research projects (APVV, VEGA, DIGI, SK–FR bilateral), lead several of them, and teach semiconductor technology, digital signal processing and embedded systems.
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4538--649X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-4538-649X)
+[![Web](https://img.shields.io/badge/web-doktorelektro.sk-F7A600)](https://doktorelektro.sk)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vratislav--rezo-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vratislav-rezo/)
 
 ## ⚡ Focus areas
@@ -43,6 +44,7 @@ My academic background is in **organic and printed electronics, gas sensors and 
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?logo=mathworks&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)
 ![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
@@ -51,22 +53,61 @@ My academic background is in **organic and printed electronics, gas sensors and 
 
 Also: Altium Designer, LTspice, Ansys (Q3D, APDL), COMSOL, LabVIEW, Simulink, Fusion 360, Node-RED.
 
-## 📂 Selected open projects
+## 🌐 Doktor Elektro — [doktorelektro.sk](https://doktorelektro.sk)
+
+My project bringing electrical engineering to the public (in Slovak): practical calculators, articles, e-books and apps.
+
+## 📂 Projects
+
+### 🎓 Teaching and educational games
+
+| Project | What it is |
+|---|---|
+| [I-MOCSS labs](https://github.com/VratislavR/I-MOCSS-cvicenia) | ESP32 lab exercises for my digital signal processing course at FEI STU |
+| [ESP32 DSP simulator](https://github.com/VratislavR/esp32-dsp-simulator) | Signal generator and two-channel oscilloscope in the browser |
+| [Logic Path](https://github.com/VratislavR/logic-path) | Game for the Logic Systems course: from bits to finite-state machines |
+| [Prahové napätie](https://github.com/VratislavR/prahove-napatie) | Virtual breadboard lab for electronic devices and circuits |
+| [Chipmaker](https://github.com/VratislavR/Chipmaker) | From wafer to packaged chip in 36 fab steps |
+| [Elektro Dielňa](https://github.com/VratislavR/elektro-dielna) | Circuit building game with real circuit calculation |
+
+### 🔌 Tools for electrical engineering and data maps
+
+| Project | What it is |
+|---|---|
+| [Voltík](https://github.com/VratislavR/Voltik) | Offline Android calculators, diagnostics and study material for electrical students |
+| [External influences map](https://github.com/VratislavR/mapa-vplyvov-sk) | External influences per STN 33 2000-5-51 with a PDF protocol |
+| [Slovak energy map](https://github.com/VratislavR/sk-energy-map) | Power lines, substations, power plants and cross-border flows |
+| [Real estate map](https://github.com/VratislavR/mapa-nehnutelnosti) | Property offers and price per m² on a map of Slovakia |
+| [Poľný modem](https://github.com/VratislavR/APRSapp) | Android app for APRS and off-grid radio communication |
+
+### 💶 Financial literacy and personal productivity
+
+| Project | What it is |
+|---|---|
+| [Škrečkov sen](https://github.com/VratislavR/skreci-sen) | Money game for children aged 6–10 |
+| [Von z klietky](https://github.com/VratislavR/von-z-klietky) | Cash-flow board game for young adults |
+| [Životná páska](https://github.com/VratislavR/zivotna-paska) | Life-long personal finance simulator, co-authored with Mgr. Anita Klimková |
+| [môj Rozpočet](https://github.com/VratislavR/mesec-rodinny-rozpocet) | Offline household budget app for Android |
+| [Rytmus](https://github.com/VratislavR/rytmus-habit-tracker) | Offline habit tracker for Android |
+| [Projects & Tasks](https://github.com/VratislavR/Projekty-a-Ulohy-Android) | Offline Android task and project manager |
+
+<details>
+<summary><b>🗄️ Student and early-career projects (2017–2020)</b></summary>
 
 | Year | Project | What it is |
 |---|---|---|
-| 2020 | [PCB Badges](https://github.com/VRDragon/badge) | Decorative badges manufactured as PCBs, including a glowing LED pumpkin |
-| 2019 | [RezevSys](https://github.com/VRDragon/RezevSys) | Touchscreen self-service reception and queue system (PHP, MySQL) |
-| 2018 | [STUBA EV Charger (STM32F105)](https://github.com/VRDragon/STUBA-EV-Charger) | Charger control firmware with OLED display and operating modes |
-| 2018 | [SGT Telemetry](https://github.com/VRDragon/STUBA_GREEN_TEAM_TELEMETRI_2018) | CAN-to-RF telemetry unit for a Formula Student electric car |
-| 2018 | [S7-1200 Conveyor Control](https://github.com/VRDragon/Conveyor-Automation-System-TIA-Portal-V13) | PLC conveyor control in TIA Portal V13 |
-| 2017 | [Arduino Web Relay 64](https://github.com/VRDragon/Arduino-64-Channel-Ethernet-Relay-Controller) | Arduino web server controlling 64 outputs over Ethernet |
-| 2017 | [OrangePi GPIO Controller](https://github.com/VRDragon/OPI-CONTROL-SYSTEM) | Flask web control of Orange Pi GPIO pins |
-| 2017 | [html (GPIO panel)](https://github.com/VRDragon/html) | PHP/JS web panel for 24 Orange Pi GPIO pins |
-| 2017 | [IR Remote Calculator](https://github.com/VRDragon/Arduino-IR-Remote-Calculator) | Calculator driven by an IR remote and a 7-segment display |
-| 2017 | [PeopleSpotter](https://github.com/VRDragon/detekcia-ludi) · [MotionWatch](https://github.com/VRDragon/detekcia-zmeny) · [ColorTracker](https://github.com/VRDragon/sledovanie-farby) | Classical computer-vision experiments with OpenCV |
+| 2020 | [PCB Badges](https://github.com/VratislavR/badge) | Decorative badges manufactured as PCBs, including a glowing LED pumpkin |
+| 2019 | [RezevSys](https://github.com/VratislavR/RezevSys) | Touchscreen self-service reception and queue system (PHP, MySQL) |
+| 2018 | [STUBA EV Charger (STM32F105)](https://github.com/VratislavR/STUBA-EV-Charger) | Charger control firmware with OLED display and operating modes |
+| 2018 | [SGT Telemetry](https://github.com/VratislavR/STUBA_GREEN_TEAM_TELEMETRI_2018) | CAN-to-RF telemetry unit for a Formula Student electric car |
+| 2018 | [S7-1200 Conveyor Control](https://github.com/VratislavR/Conveyor-Automation-System-TIA-Portal-V13) | PLC conveyor control in TIA Portal V13 |
+| 2017 | [Arduino Web Relay 64](https://github.com/VratislavR/Arduino-64-Channel-Ethernet-Relay-Controller) | Arduino web server controlling 64 outputs over Ethernet |
+| 2017 | [OrangePi GPIO Controller](https://github.com/VratislavR/OPI-CONTROL-SYSTEM) | Flask web control of Orange Pi GPIO pins |
+| 2017 | [html (GPIO panel)](https://github.com/VratislavR/html) | PHP/JS web panel for 24 Orange Pi GPIO pins |
+| 2017 | [IR Remote Calculator](https://github.com/VratislavR/Arduino-IR-Remote-Calculator) | Calculator driven by an IR remote and a 7-segment display |
+| 2017 | [PeopleSpotter](https://github.com/VratislavR/detekcia-ludi) · [MotionWatch](https://github.com/VratislavR/detekcia-zmeny) · [ColorTracker](https://github.com/VratislavR/sledovanie-farby) | Classical computer-vision experiments with OpenCV |
 
-More: [APRSapp](https://github.com/VRDragon/APRSapp), an Android app for APRS and off-grid radio communication. 
+</details>
 
 ## 📫 Get in touch
 
