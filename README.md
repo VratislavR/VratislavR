@@ -25,6 +25,7 @@ My academic background is in **organic and printed electronics, gas sensors and 
 - 🥇 Member of the STU team awarded **Scientist of the Year 2025 – Significant Scientific Contribution** (2026)
 - 🎓 **Student of the Year 2018** at STU (outstanding results in research and development); Dean's Awards for best work in *Electronics and Photonics* (2020, 2021); IEEE Czechoslovakia Section Award (2021)
 - 📄 Author of journal papers and conference contributions (ASDAM, ADEPT, ICETA and others) and of several **utility models** and patent applications in sensors and wearable devices
+- 🧪 Author of the physics and technology kit [*Electric circuits and semiconductors in practice*](https://www.nocvedy.sk/vedecky-kurier/) (ages 12–17) for the **Science Courier** (*Vedecký kuriér*) of the Slovak Researchers' Night
 - 🏁 Former member of **Stuba Green Team** (Formula Student electric car): telemetry, sensor systems and the *Smart charging system* in my bachelor thesis
 - 🚀 Graduate of the **ESET Challenger Science** programme (2025) and research stays at **ITRI (Taiwan)**, **ENSICAEN (France)** and **HUN-REN (Hungary)**
 
