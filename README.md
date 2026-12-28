@@ -2,7 +2,7 @@
 
 **Ing., PhD. · Researcher & engineer in power electronics, semiconductors and sensors** · Bratislava, Slovakia 🇸🇰
 
-I work at the **Institute of Electronics and Photonics, FEI STU Bratislava**, within **SK CHIPS** (Slovak Centre for Semiconductors). I lead a design team for **power modules** (data centers, electric vehicles) and work in the measurement team, focusing on the thermal and electrical characterization of **Si IGBT and SiC** power semiconductors.
+I work at the **Institute of Electronics and Photonics, FEI STU Bratislava**, within the [**SK CHIPS Competence Centre**](https://www.skchipscompetencecentre.sk/). I lead a design team for **power modules** (data centers, electric vehicles) and work in the measurement team, focusing on the thermal and electrical characterization of **Si IGBT and SiC** power semiconductors.
 
 My academic background is in **organic and printed electronics, gas sensors and biosensors** (PhD 2025: *Development of wearable organic electronics for biosensor applications*). I take part in national and international research projects (APVV, VEGA, DIGI, SK–FR bilateral), lead several of them, and teach semiconductor technology, digital signal processing and embedded systems.
 
